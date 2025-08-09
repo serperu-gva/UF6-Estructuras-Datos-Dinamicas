@@ -5,9 +5,9 @@ import { withMermaid } from "vitepress-plugin-mermaid";
 // https://vitepress.dev/reference/site-config
 export default withMermaid({
   lang: 'ca-ES',
-  title: 'UF5',
+  title: 'UF5_2',
   description: 'Descripció',
-  base: '/UF5/',
+  base: '/UF5_2/',
   outDir: '../docs',
   markdown: {
     config(md) {
