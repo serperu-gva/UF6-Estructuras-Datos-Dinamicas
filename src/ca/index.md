@@ -26,6 +26,7 @@ Aquesta unitat didàctica té com a objectiu aprofundir en estructures de dades 
 - Objectiu 5.9: Utilitzar **iteradors** per a recórrer eficientment els elements de les llistes i altres col·leccions.
 - Objectiu 5.10: Entendre les característiques i avantatges de les diferents col·leccions de dades disponibles (llistes, piles, cues, arbres, taules hash) i saber quin és el seu ús més adequat.
 - Objectiu 5.11: Introduir-se en l'ús d'estructures de dades avançades com els **arbres** i les **taules hash** per optimitzar la cerca i l'accés a dades.
+- Objectiu 5.12: Aplicar operacions agregades (map, filter, reduce) en col·leccions de dades per a la seva manipulació i anàlisi.
 
 ---
 
@@ -34,6 +35,7 @@ Aquesta unitat didàctica té com a objectiu aprofundir en estructures de dades 
 | **RA06.c**. S'han utilitzat llistes per a emmagatzemar i processar informació. | **Objectiu 5.7** |
 | **RA06.d**. S'han utilitzat iteradors per a recórrer els elements de les llistes. | **Objectiu 5.9** |
 | **RA06.e**. S'han reconegut les característiques i avantatges de cadascuna de les col·leccions de dades disponibles. | **Objectiu 5.10** |
+| **RA06.j**. S'han utilitzat operacions agregades per al maneig d'informació emmagatzemada en col·leccions. | **Objectiu 5.12** |
 
 :::
 

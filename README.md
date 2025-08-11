@@ -96,6 +96,7 @@ Notas:
   - 3- Pilas (stacks)
   - 4- Colas (queues)
   - 5- Árboles (trees)
+  - 7- Operacions agregades (map, filter, reduce)
 - Actualizar y revisar:
   - 2- Listas (lists y ArrayList)
   - 6- Tablas hash (hashMap)
