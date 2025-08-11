@@ -19,25 +19,21 @@ Aquesta unitat aprofundeix en el món de les estructures de dades dinàmiques, q
 
 ::: tip Objectius cuberts i relació amb RA
 
-Aquest tema aborda els conceptes pràctics i sintàctics d'un llenguatge de programació específic, que són la base per a escriure codi funcional.
+Aquesta unitat didàctica té com a objectiu aprofundir en estructures de dades que permeten una gestió més flexible de la informació, superant les limitacions dels arrays.
 
-- Objectiu 3.5: Identificar els diferents tipus de dades i saber quan utilitzar-los.
-- Objectiu 3.6: Declarar i utilitzar variables i literals per a emmagatzemar dades.
-- Objectiu 3.7: Emprar operadors aritmètics, lògics i de comparació en expressions.
-- Objectiu 3.8: Implementar l'entrada i eixida de dades a través de la consola.
-- Objectiu 3.9: Escriure codi amb estructures de control alternatives (condicionals).
+- Objectiu 5.7: Identificar i utilitzar **llistes enllaçades** per emmagatzemar, processar i recórrer dades de manera dinàmica.
+- Objectiu 5.8: Reconéixer i aplicar les lògiques **LIFO** (piles o *stacks*) i **FIFO** (cues o *queues*) en la gestió de dades.
+- Objectiu 5.9: Utilitzar **iteradors** per a recórrer eficientment els elements de les llistes i altres col·leccions.
+- Objectiu 5.10: Entendre les característiques i avantatges de les diferents col·leccions de dades disponibles (llistes, piles, cues, arbres, taules hash) i saber quin és el seu ús més adequat.
+- Objectiu 5.11: Introduir-se en l'ús d'estructures de dades avançades com els **arbres** i les **taules hash** per optimitzar la cerca i l'accés a dades.
 
 ---
 
 | Criteri d'Avaluació | Objectius Didàctics |
 | :--- | :--- |
-| **RA1-a**. S'han identificat els blocs que componen l'estructura d'un programa informàtic. | **Objectiu 3.2** |
-| **RA1-d**. S'han identificat els diferents tipus de variables i la utilitat específica de cadascun. | **Objectiu 3.5, Objectiu 3.6** |
-| **RA1-e**. S'ha modificat el codi d'un programa per a crear i utilitzar variables. | **Objectiu 3.6** |
-| **RA1-f**. S'han creat i utilitzat constants i literals. | **Objectiu 3.6** |
-| **RA1-g**. S'han classificat, reconegut i utilitzat en expressions els operadors del llenguatge. | **Objectiu 3.7** |
-| **RA1-h**. S'ha comprovat el funcionament de les conversions de tipus explícites i implícites. | **Objectiu 3.6** |
-| **RA1-i**. S'han introduït comentaris en el codi. | **Objectiu 3.5** |
+| **RA06.c**. S'han utilitzat llistes per a emmagatzemar i processar informació. | **Objectiu 5.7** |
+| **RA06.d**. S'han utilitzat iteradors per a recórrer els elements de les llistes. | **Objectiu 5.9** |
+| **RA06.e**. S'han reconegut les característiques i avantatges de cadascuna de les col·leccions de dades disponibles. | **Objectiu 5.10** |
 
 :::
 

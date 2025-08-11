@@ -19,7 +19,7 @@ export default ({
       title: 'UF5.2 - Estructuras de Datos Dinámicas II',
       description: 'Unidad 5.2 donde se introducen las estructuras de datos dinámicas avanzadas.',
       themeConfig: {
-        siteTitle: 'Estructuras de Datos Dinámicas II',
+        siteTitle: 'Estructuras de </br>Datos Dinámicas II',
         outline: { label: 'En esta página' },
           docFooter: { prev: 'Anterior', next: 'Siguiente' },
           nav: [
@@ -37,7 +37,7 @@ export default ({
       title: 'U5.2 - Estrucutures de Dades Dinàmiques II',
       description: 'Unitat 5.2 on s\'introduïxen les estructures de dades dinàmiques avançades.',
       themeConfig: {
-        siteTitle: 'Estrucutures de Dades Dinàmiques II',
+        siteTitle: 'Estrucutures de </br>Dades Dinàmiques II',
         outline: { label: 'En aquesta pàgina' },
           docFooter: { prev: 'Anterior', next: 'Següent' },
           nav: [

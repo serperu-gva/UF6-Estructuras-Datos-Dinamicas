@@ -88,3 +88,14 @@ Notas:
 - Los puertos 5173 (dev) y 24678 (HMR) deben estar libres.
 - El contenedor ejecuta `npm ci` al iniciar para asegurar dependencias limpias.
 - El volumen /app/node_modules evita que tu node_modules host sobrescriba el del contenedor.
+
+# TODOS PENDIENTES
+
+- Traducir el contenido a castellano.
+- Completar añadiendo contenido, ejemplos y ejercicios prácticos:
+  - 3- Pilas (stacks)
+  - 4- Colas (queues)
+  - 5- Árboles (trees)
+- Actualizar y revisar:
+  - 2- Listas (lists y ArrayList)
+  - 6- Tablas hash (hashMap)
