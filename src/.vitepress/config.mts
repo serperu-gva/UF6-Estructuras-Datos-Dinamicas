@@ -1,7 +1,7 @@
 import { tabsMarkdownPlugin } from 'vitepress-plugin-tabs'
 
 export default ({
-  base: '/UF5_2/',
+  base: '/UF5_2-60v8ej7NDx63X55NNgvq/',
   outDir: '../docs',
   markdown: {
     config(md) {
