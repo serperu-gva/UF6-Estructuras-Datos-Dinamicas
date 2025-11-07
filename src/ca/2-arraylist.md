@@ -14,6 +14,20 @@ La principal diferència entre arrays i ArrayList en Java és:
   - Només poden emmagatzemar objectes (no tipus primitius).
   - Es poden modificar, afegint o eliminant elements.
 
+Taula amb la correspondencia entre tipus primitius i tipus objecte:
+
+| Tipo primitivo | Clase envolvente (Wrapper Class) |
+|-----------------|----------------------------------|
+| `byte`          | `Byte`                           |
+| `short`         | `Short`                          |
+| `int`           | `Integer`                        |
+| `long`          | `Long`                           |
+| `float`         | `Float`                          |
+| `double`        | `Double`                         |
+| `char`          | `Character`                      |
+| `boolean`       | `Boolean`                        |
+
+
 Alguns detalls importants dels ArrayList:
 
 - Es declaren especificant el tipus de dades dels elements que emmagatzemaran entre < >.  
