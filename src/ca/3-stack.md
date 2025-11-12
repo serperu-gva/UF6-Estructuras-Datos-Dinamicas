@@ -1,0 +1,82 @@
+# 3. La classe Stack 
+
+Una Stack és un tipus de col·lecció en Java que emmagatzema dades seguint l’ordre LIFO (Last In, First Out), és a dir, l’últim que entra és el primer que ix.
+
+Les piles són útils per a desfer accions, recórrer estructures o guardar passos temporals.
+
+Per exemple, podem crear una pila per a emmagatzemar números:
+
+::: tabs Java
+
+```Java
+
+Stack<Integer> pila = new Stack<>();
+```
+:::
+
+Ací declarem una Stack d’enters (Integer).
+
+Per a afegir dades a la pila fem servir el mètode push:
+
+::: tabs Java
+
+``` Java
+pila.push(10);
+pila.push(20);
+pila.push(30);
+```
+
+Ara la pila conté els elements [10, 20, 30], on 30 és l’últim que hem afegit.
+
+Per a traure un element fem servir pop, que lleva i retorna l’últim afegit:
+
+::: tabs Java
+
+``` Java
+int ultim = pila.pop(); // ultim = 30
+```
+
+:::
+
+També podem mirar l’últim element sense llevar-lo amb peek:
+
+::: tabs Java
+
+``` Java
+int cima = pila.peek(); // cima = 20
+```
+:::
+
+El exemple complet podria ser el següent:
+
+::: tabs Java
+
+``` Java
+// Importem la llibreria per a poder utilitzar Stack
+import java.util.Stack;
+
+public class ExempleStack {
+  public static void main(String[] args) {
+
+    // Creem la pila
+    Stack<Integer> pila = new Stack<>();
+
+    // Afegim elements
+    pila.push(10);
+    pila.push(20);
+    pila.push(30);
+
+    // Consultem l’últim sense llevar-lo
+    System.out.println("Últim element (cima): " + pila.peek());
+
+    // Traiem els elements un per un
+    while (!pila.isEmpty()) {
+      int valor = pila.pop();
+      System.out.println("Traent: " + valor);
+    }
+
+    // Comprovem si la pila està buida
+    System.out.println("Pila buida? " + pila.isEmpty());
+  }
+}
+```
