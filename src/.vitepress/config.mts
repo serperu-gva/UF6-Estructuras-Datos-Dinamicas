@@ -27,7 +27,7 @@ export default ({
             { text: '📚 Contenidos', items: [
               { text: '1. Taules hash', link: '/1-hashmap' }, 
               { text: '2. Coles', link: '/2-queue' }, 
-              { text: '3. Piles', link: '/3-piles' },
+              { text: '3. Piles', link: '/3-stack' },
               { text: '✏️Exercicis', link: '/4-exercicis' }
             ]}
           ]
@@ -46,9 +46,9 @@ export default ({
           nav: [
             { text: '🏠 Inici', link: '/ca/index' },
             { text: '📚 Continguts', items: [
-              { text: '1. Taules hash', link: '/1-hashmap' }, 
+              { text: '1. Taules hash', link: '/ca/1-hashmap' }, 
               { text: '2. Coles', link: '/ca/2-queue' }, 
-              { text: '3. Piles', link: '/ca/3-piles' },
+              { text: '3. Piles', link: '/ca/3-stack' },
               { text: '✏️Exercicis', link: '/ca/4-exercicis' }
             ]}
           ]
@@ -69,7 +69,7 @@ export default ({
         //  { text: '<img src="img/logo-centro.png" class="logo-anim" style="vertical-align:middle; height:150px;">', link: '' },
              { text: '1. Taules hash', link: '/1-hashmap' }, 
               { text: '2. Coles', link: '/2-queue' }, 
-              { text: '3. Piles', link: '/3-piles' },
+              { text: '3. Piles', link: '/3-stack' },
               { text: '✏️Exercicis', link: '/4-exercicis' }
           ]
         }
@@ -79,9 +79,9 @@ export default ({
            
        //     { text: '<img src="../img/logo-gva.png" class="logo-anim" style="vertical-align:middle; height:150px; margin-top:100px;">', link: '' },
        //   { text: '<img src="../img/logo-centro.png" class="logo-anim" style="vertical-align:middle; height:150px;">', link: '' },
-             { text: '1. Taules hash', link: '/1-hashmap' }, 
+             { text: '1. Taules hash', link: '/ca/1-hashmap' }, 
               { text: '2. Coles', link: '/ca/2-queue' }, 
-              { text: '3. Piles', link: '/ca/3-piles' },
+              { text: '3. Piles', link: '/ca/3-stack' },
               { text: '✏️Exercicis', link: '/ca/4-exercicis' }
           ]
         }
