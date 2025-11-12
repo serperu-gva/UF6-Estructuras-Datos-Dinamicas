@@ -6,77 +6,83 @@ Les piles són útils per a desfer accions, recórrer estructures o guardar pass
 
 Per exemple, podem crear una pila per a emmagatzemar números:
 
-::: tabs Java
+::: tabs
+== Java
 
-```Java
-
+```java
 Stack<Integer> pila = new Stack<>();
 ```
+
 :::
 
 Ací declarem una Stack d’enters (Integer).
 
 Per a afegir dades a la pila fem servir el mètode push:
 
-::: tabs Java
+::: tabs 
+== Java
 
-``` Java
-pila.push(10);
-pila.push(20);
-pila.push(30);
+  ``` Java
+  pila.push(10);
+  pila.push(20);
+  pila.push(30);
 ```
 
 Ara la pila conté els elements [10, 20, 30], on 30 és l’últim que hem afegit.
 
 Per a traure un element fem servir pop, que lleva i retorna l’últim afegit:
 
-::: tabs Java
+::: tabs 
+== Java
 
-``` Java
-int ultim = pila.pop(); // ultim = 30
-```
+  ``` Java
+  int ultim = pila.pop(); // ultim = 30
+  ```
 
 :::
 
 També podem mirar l’últim element sense llevar-lo amb peek:
 
-::: tabs Java
+::: tabs 
+== Java
 
-``` Java
-int cima = pila.peek(); // cima = 20
-```
+  ``` Java
+  int cima = pila.peek(); // cima = 20
+  ```
 :::
 
 El exemple complet podria ser el següent:
 
-::: tabs Java
+::: tabs 
+== Java
 
-``` Java
-// Importem la llibreria per a poder utilitzar Stack
-import java.util.Stack;
+  ``` Java
+  // Importem la llibreria per a poder utilitzar Stack
+  import java.util.Stack;
 
-public class ExempleStack {
-  public static void main(String[] args) {
+  public class ExempleStack {
+    public static void main(String[] args) {
 
-    // Creem la pila
-    Stack<Integer> pila = new Stack<>();
+      // Creem la pila
+      Stack<Integer> pila = new Stack<>();
 
-    // Afegim elements
-    pila.push(10);
-    pila.push(20);
-    pila.push(30);
+      // Afegim elements
+      pila.push(10);
+      pila.push(20);
+      pila.push(30);
 
-    // Consultem l’últim sense llevar-lo
-    System.out.println("Últim element (cima): " + pila.peek());
+      // Consultem l’últim sense llevar-lo
+      System.out.println("Últim element (cima): " + pila.peek());
 
-    // Traiem els elements un per un
-    while (!pila.isEmpty()) {
-      int valor = pila.pop();
-      System.out.println("Traent: " + valor);
+      // Traiem els elements un per un
+      while (!pila.isEmpty()) {
+        int valor = pila.pop();
+        System.out.println("Traent: " + valor);
+      }
+
+      // Comprovem si la pila està buida
+      System.out.println("Pila buida? " + pila.isEmpty());
     }
-
-    // Comprovem si la pila està buida
-    System.out.println("Pila buida? " + pila.isEmpty());
   }
-}
-```
+  ```
+:::

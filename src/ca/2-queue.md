@@ -7,6 +7,7 @@ Les cues són molt útils quan volem gestionar elements en ordre d’arribada, c
 Per exemple, podem crear una cua per a emmagatzemar els noms de persones que esperen:
 
 ::: tabs
+== Java
 ```Java
 Queue<String> cua = new LinkedList<>();
 :::
@@ -27,7 +28,8 @@ Ara hem afegit a Josep, Maria i Pere a la cua, en eixe ordre.
 
 Per a obtindre o traure un element de la cua, utilitzem el mètode poll (lleva i retorna el primer element):
 
-::: Java
+::: tabs
+== Java
 ``` Java
 String primer = cua.poll(); // primer = "Josep"
 ```
@@ -35,7 +37,9 @@ String primer = cua.poll(); // primer = "Josep"
 
 També podem mirar el primer element sense llevar-lo amb peek:
 
-::: Java
+::: tabs
+== Java
+
 ```Java
 String seguent = cua.peek(); // seguent = "Maria"
 ```
@@ -43,7 +47,9 @@ String seguent = cua.peek(); // seguent = "Maria"
 
 El exemple complet podria ser el següent:
 
-::: Java
+::: tabs
+== Java
+
 ```Java
 
 // Importem les llibreries necessàries
