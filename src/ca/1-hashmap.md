@@ -69,37 +69,6 @@ Vorem que és molt ràpid i fàcil accedir als valors a partir de la clau.
 
 El exemple complet podria ser el següent:  
 
-::: tabs
-== Java
-
-# 5. Diccionaris o Mapes (HashMap)
-
-Un **diccionari** o **mapa** és una estructura de dades que permet emmagatzemar informació en **parelles clau-valor**.  
-A diferència d’una llista, on els elements tenen una posició numèrica (índex), ací cada valor s’identifica amb una **clau única**.
-
-En Java, aquesta estructura es coneix com a **HashMap**, però en altres llenguatges rep noms com:
-- **Dictionary** (C#, Python)
-- **Map** (C++, Kotlin, JavaScript)
-- **Associative array** (PHP)
-
-## Concepte general
-- Cada element està format per una **clau** i un **valor**.  
-- Les claus no poden repetir-se.  
-- Els valors poden ser de qualsevol tipus (text, número, objecte, etc.).  
-- Les operacions de cerca per clau són molt ràpides.
-
-## Operacions bàsiques (aplicables a qualsevol llenguatge)
-
-| Operació | Descripció | Equivalent en altres llenguatges |
-|-----------|-------------|-----------------------------------|
-| **put / set / insert** | Afig una nova parella clau-valor | `put()`, `set()`, `dict[key] = value` |
-| **get / access** | Retorna el valor associat a una clau | `get()`, `dict[key]`, `map.get()` |
-| **remove / delete** | Elimina una parella clau-valor | `remove()`, `delete dict[key]` |
-| **containsKey / in** | Comprova si existeix una clau | `containsKey()`, `key in dict` |
-| **keySet / keys** | Retorna totes les claus | `keys()` / `keySet()` |
-| **values** | Retorna tots els valors | `values()` |
-
----
 
 ## Exemples
 
