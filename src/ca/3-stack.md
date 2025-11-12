@@ -1,8 +1,24 @@
-# 3. La classe Stack 
+# 3. La Pila (Stack)
 
-Una Stack és un tipus de col·lecció en Java que emmagatzema dades seguint l’ordre LIFO (Last In, First Out), és a dir, l’últim que entra és el primer que ix.
+Una **pila (Stack)** és una estructura de dades comuna en programació que emmagatzema els elements seguint l’ordre **LIFO (Last In, First Out)**, és a dir, **l’últim que entra és el primer que ix**.
 
-Les piles són útils per a desfer accions, recórrer estructures o guardar passos temporals.
+## Concepte general
+- Una **pila** funciona com una pila de plats: sempre es posa un damunt de l’altre, i només pots traure l’últim que has posat.  
+- És molt útil per:
+  - Desfer accions (com “Ctrl + Z” en un editor).  
+  - Recórrer estructures recursives.  
+  - Guardar passos o estats temporals.  
+
+## Operacions bàsiques (aplicables a qualsevol llenguatge)
+
+| Operació | Descripció | Equivalent en altres llenguatges |
+|-----------|-------------|-----------------------------------|
+| **push** | Afig un element al final (cima) de la pila | `push()` / `append()` |
+| **pop** | Lleva i retorna l’últim element | `pop()` / `removeLast()` |
+| **peek / top** | Mostra l’últim element sense llevar-lo | `peek()` / `top()` |
+| **isEmpty** | Comprova si la pila està buida | `isEmpty()` / `empty()` / `length == 0` |
+
+---
 
 Per exemple, podem crear una pila per a emmagatzemar números:
 

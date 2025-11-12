@@ -1,8 +1,25 @@
-# 2. La classe Queue
+# 2. La Cua (Queue)
 
-Una Queue és un tipus de col·lecció en Java que ens permet emmagatzemar dades seguint l’ordre FIFO (First In, First Out), és a dir, el primer que entra és el primer que ix.
+Una **cua (Queue)** és una estructura de dades molt utilitzada en programació i present en quasi tots els llenguatges.  
+El seu funcionament es basa en el principi **FIFO (First In, First Out)**, és a dir: **el primer element que entra és el primer que ix**.
 
-Les cues són molt útils quan volem gestionar elements en ordre d’arribada, com per exemple una cua de persones esperant el seu torn.
+## Concepte general
+- Una **cua** és com una fila de persones esperant el seu torn: la primera que arriba és la primera que serà atesa.  
+- Es pot usar per:
+  - Gestionar peticions en ordre d’arribada.  
+  - Emmagatzemar tasques pendents.  
+  - Simular processos (per exemple, cua d’impressió o cua de missatges).  
+
+## Operacions bàsiques (aplicables a qualsevol llenguatge)
+
+| Operació | Descripció | Equivalent en altres llenguatges |
+|-----------|-------------|-----------------------------------|
+| **enqueue / add / push** | Afig un element al final de la cua | `enqueue()` / `append()` / `push()` |
+| **dequeue / poll / remove** | Lleva i retorna el primer element | `dequeue()` / `pop(0)` / `shift()` |
+| **peek / front / first** | Mostra el primer element sense llevar-lo | `peek()` / `front()` / `first()` |
+| **isEmpty** | Comprova si la cua està buida | `isEmpty()` / `empty()` / `length == 0` |
+
+---
 
 Per exemple, podem crear una cua per a emmagatzemar els noms de persones que esperen:
 
