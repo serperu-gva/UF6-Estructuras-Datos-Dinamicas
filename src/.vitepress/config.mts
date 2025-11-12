@@ -25,7 +25,10 @@ export default ({
           nav: [
             { text: '🏠 Inicio', link: '/' },
             { text: '📚 Contenidos', items: [
-              
+              { text: '1. Taules hash', link: '/1-hashmap' }, 
+              { text: '2. Coles', link: '/2-queue' }, 
+              { text: '3. Piles', link: '/3-piles' },
+              { text: '4. Exercicis', link: '/4-exercicis' }
             ]}
           ]
       }
@@ -43,7 +46,10 @@ export default ({
           nav: [
             { text: '🏠 Inici', link: '/ca/index' },
             { text: '📚 Continguts', items: [
-              
+              { text: '1. Taules hash', link: '/1-hashmap' }, 
+              { text: '2. Coles', link: '/ca/2-queue' }, 
+              { text: '3. Piles', link: '/ca/3-piles' },
+              { text: '4. Exercicis', link: '/ca/4-exercicis' }
             ]}
           ]
       }
