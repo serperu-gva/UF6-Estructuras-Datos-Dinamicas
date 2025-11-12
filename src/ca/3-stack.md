@@ -20,7 +20,9 @@ Una **pila (Stack)** és una estructura de dades comuna en programació que emma
 
 ---
 
-Per exemple, podem crear una pila per a emmagatzemar números:
+## Exemples
+
+Podem crear una pila per a emmagatzemar números:
 
 ::: tabs
 == Java

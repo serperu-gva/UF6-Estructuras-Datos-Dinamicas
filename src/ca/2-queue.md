@@ -21,10 +21,13 @@ El seu funcionament es basa en el principi **FIFO (First In, First Out)**, és a
 
 ---
 
-Per exemple, podem crear una cua per a emmagatzemar els noms de persones que esperen:
+## Exemples
+
+Podem crear una cua per a emmagatzemar els noms de persones que esperen:
 
 ::: tabs
 == Java
+
 ```Java
 Queue<String> cua = new LinkedList<>();
 :::

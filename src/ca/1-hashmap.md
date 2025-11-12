@@ -101,7 +101,10 @@ En Java, aquesta estructura es coneix com a **HashMap**, però en altres llengua
 
 ---
 
-## Exemple en Java
+## Exemples
+
+::: tabs
+== Java
 
 ```java
 // Importem la llibreria per a poder utilitzar HashMap
@@ -137,4 +140,3 @@ public class ExempleHashMap {
 
 ```
 
-:::
