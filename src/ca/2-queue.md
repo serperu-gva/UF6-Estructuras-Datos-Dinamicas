@@ -1,4 +1,4 @@
-1. La classe Queue
+# 2. La classe Queue
 
 Una Queue és un tipus de col·lecció en Java que ens permet emmagatzemar dades seguint l’ordre FIFO (First In, First Out), és a dir, el primer que entra és el primer que ix.
 
