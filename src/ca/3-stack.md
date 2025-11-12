@@ -40,15 +40,16 @@ Per a afegir dades a la pila fem servir el mètode push:
 ::: tabs 
 == Java
 
-  ``` Java
-  pila.push(10);
-  pila.push(20);
-  pila.push(30);
+``` Java
+pila.push(10);
+pila.push(20);
+pila.push(30);
 ```
+:::
 
 Ara la pila conté els elements [10, 20, 30], on 30 és l’últim que hem afegit.
 
-Per a traure un element fem servir pop, que lleva i retorna l’últim afegit:
+Traem un element: lleva i retorna l’últim afegit:
 
 ::: tabs 
 == Java
@@ -59,7 +60,7 @@ Per a traure un element fem servir pop, que lleva i retorna l’últim afegit:
 
 :::
 
-També podem mirar l’últim element sense llevar-lo amb peek:
+També podem mirar l’últim element sense llevar-lo:
 
 ::: tabs 
 == Java
