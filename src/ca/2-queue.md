@@ -46,7 +46,7 @@ cua.add("Pere");
 
 Ara hem afegit a Josep, Maria i Pere a la cua, en eixe ordre.
 
-Per a obtindre o traure un element de la cua, utilitzem el mètode poll (lleva i retorna el primer element):
+Obtenir o traure un element de la cua (lleva i retorna el primer element):
 
 ::: tabs
 == Java
@@ -55,7 +55,7 @@ String primer = cua.poll(); // primer = "Josep"
 ```
 :::
 
-També podem mirar el primer element sense llevar-lo amb peek:
+També podem mirar el primer element sense llevar-lo:
 
 ::: tabs
 == Java
