@@ -16,7 +16,7 @@ Ací declarem una Queue de tipus String, que farà servir una LinkedList interna
 
 Per a afegir dades a la cua fem servir el mètode add:
 
-::: Java
+::: tabs
 ``` Java
 cua.add("Josep");
 cua.add("Maria");
