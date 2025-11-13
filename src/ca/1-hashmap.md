@@ -67,6 +67,29 @@ int edatMaria = persona.get("Maria"); //edatMaria = 25
 
 Vorem que és molt ràpid i fàcil accedir als valors a partir de la clau.
 
+Per recorrer el mapa es pot fer en un **bucle foreach** que itera dirèctament sobre les **entrades** del mapa.
+
+::: tabs
+== Java
+
+- Cada entrada (Entry) conté una clau i el valor associat.
+- Això s’aconsegueix amb el mètode entrySet(), que retorna un conjunt (Set) d’objectes Map.Entry.
+Cada Map.Entry representa una parella clau-valor dins del mapa.
+
+```java
+for (Map.Entry<Clau, Valor> entrada : mapa.entrySet()) {
+    // Accedim a la clau i al valor
+    Clau clau = entrada.getKey();
+    Valor valor = entrada.getValue();
+
+    // Fem alguna acció amb ells
+    System.out.println(clau + " -> " + valor);
+}
+
+
+```
+:::
+
 El exemple complet podria ser el següent:  
 
 
@@ -78,6 +101,9 @@ El exemple complet podria ser el següent:
 ```java
 // Importem la llibreria per a poder utilitzar HashMap
 import java.util.HashMap;
+// Importem la llibreria per a poder utilitzar HashMap
+import java.util.HashMap;
+import java.util.Map;
 
 public class ExempleHashMap {
   public static void main(String[] args) {
@@ -93,9 +119,10 @@ public class ExempleHashMap {
     int edatMaria = persona.get("Maria");
     System.out.println("Edat de Maria: " + edatMaria);
 
-    // Recorrem totes les claus i valors
-    for (String clau : persona.keySet()) {
-      int valor = persona.get(clau);
+    // 🔹 Recorregut amb entrySet()
+    for (Map.Entry<String, Integer> entrada : persona.entrySet()) {
+      String clau = entrada.getKey();
+      int valor = entrada.getValue();
       System.out.println(clau + " - " + valor);
     }
 
@@ -106,6 +133,7 @@ public class ExempleHashMap {
     System.out.println("Conté Maria? " + persona.containsKey("Maria"));
   }
 }
+
 
 ```
 
