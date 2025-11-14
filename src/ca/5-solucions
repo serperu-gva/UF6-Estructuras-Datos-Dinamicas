@@ -306,42 +306,274 @@ public static void main(String[] args) {
 
 ## 📋 Enunciat Q5
 
+Es vol simular una cua d’autobusos en una estació.
 
+**a)** Cada autobús s’identifica pel seu número de línia.  
+**b)** Els autobusos arriben i s’afegeixen a la cua.  
+**c)** Cada vegada que un autobús ix, es lleva de la cua.  
+**d)** Mostra la situació actual de la cua després de cada eixida.  
+**e)** Afig una opció per a veure quin és el pròxim autobús que eixirà (`peek`).  
 
 ## 🛠️ Solució proposada
+a) Identificar cada autobús pel seu número de línia
+- Cada autobús es representa simplement pel seu número de línia (String o int).
+- Quan l’usuari introdueix un nou autobús, es llig pel teclat.
+- Aquest número de línia serà l’element que guardarem en la cua.
 
+b) Afegir els autobusos a una cua (Queue)
+- S’utilitza una estructura de tipus `Queue<String>`, implementada amb `LinkedList`.
+- Quan arriba un autobús, s’afegeix al final de la cua amb `add()`.
+
+
+c) Eliminar l’autobús que ix de la cua
+- Quan un autobús ix, s’utilitza `poll()`, que:
+  - elimina i retorna el primer element de la cua,
+  - o torna `null` si la cua està buida.
+- Després d’eliminar-lo, es mostra l’estat actual de la cua per saber quins autobusos queden en espera.
+
+d) Mostrar la situació actual de la cua després de cada eixida
+- Després d’una eixida, es mostra la cua completa directament imprimint l’objecte `Queue`.
+  - Exemple:
+    ```java
+    System.out.println("Situació actual de la cua: " + cua);
+    ```
+- Això permet visualitzar els autobusos pendents i l’ordre d’eixida.
+
+e) Consultar quin serà el pròxim autobús que eixirà
+- Per saber quin autobús eixirà sense eliminar-lo, s’utilitza `peek()`.
+- `peek()` retorna el primer element de la cua sense modificar-la.
+- Si la cua és buida, retorna `null`.
+- És útil per informar a l’usuari del pròxim autobús que eixirà.
 
 
 ## 📦 Codi Java
 
 ```java
+public static void main(String[] args) {
+        Queue<String> cua = new LinkedList<>();
+        Scanner sc = new Scanner(System.in);
+        int opcio;
+
+        do {
+            System.out.println("\n--- MENÚ AUTOBUSOS ---");
+            System.out.println("1. Arriba un autobús");
+            System.out.println("2. Ix un autobús");
+            System.out.println("3. Mostrar pròxim autobús");
+            System.out.println("4. Mostrar cua completa");
+            System.out.println("0. Eixir");
+            System.out.print("Opció: ");
+            opcio = sc.nextInt();
+            sc.nextLine(); // netejar buffer
+
+            switch (opcio) {
+                case 1:
+                    System.out.print("Número de línia de l'autobús: ");
+                    String linia = sc.nextLine();
+                    cua.add(linia);
+                    System.out.println("Autobús " + linia + " afegit a la cua.");
+                    break;
+
+                case 2:
+                    if (cua.isEmpty()) {
+                        System.out.println("No hi ha autobusos a la cua.");
+                    } else {
+                        String eixit = cua.poll(); // elimina el primer
+                        System.out.println("Ha eixit l'autobús: " + eixit);
+                        System.out.println("Situació actual de la cua: " + cua);
+                    }
+                    break;
+
+                case 3:
+                    if (cua.isEmpty()) {
+                        System.out.println("No hi ha autobusos a la cua.");
+                    } else {
+                        System.out.println("El pròxim autobús serà: " + cua.peek());
+                    }
+                    break;
+
+                case 4:
+                    System.out.println("Cua actual: " + cua);
+                    break;
+
+                case 0:
+                    System.out.println("Eixint del programa...");
+                    break;
+
+                default:
+                    System.out.println("Opció no vàlida.");
+            }
+        } while (opcio != 0);
+
+        sc.close();
+
+    }
 ```
 
 # 🧠 Exercici S1
 
 ## 📋 Enunciat S1
-
+**a)** Demana una frase per teclat i guarda cada paraula en una pila.  
+**b)** Mostra la frase en ordre invers traient les paraules una a una amb `pop`.  
+**c)** Mostra la frase original i la invertida.  
 
 
 ## 🛠️ Solució proposada
+ a) Demanar una frase i guardar cada paraula en una pila
+- Primer es demana una frase completa per teclat.
+- La frase es separa en paraules fent `split(" ")`.
+- Cada paraula es guarda en la pila utilitzant l’operació `push()`.
+- Això provoca que la primera paraula quede al fons i l’última quede al cim de la pila.
+
+ b) Mostrar la frase en ordre invers traient les paraules una a una amb `pop()`
+- Per invertir l’ordre, s’extrau cada paraula amb `pop()`, que retorna sempre l’element del cim.
+- Com que la pila és una estructura LIFO (Last In, First Out), la frase apareix invertida.
+- Les paraules s’afegeixen a una nova cadena que forma la frase invertida.
+
+ c) Mostrar la frase original i la frase invertida
+- Finalment, es mostra la frase original tal com l’ha introduïda l’usuari.
+- També es mostra la frase invertida generada a partir de les extraccions de la pila.
 
 
 
 ## 📦 Codi Java
 
 ```java
+public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Stack<String> pila = new Stack<>();
+
+        // a) Demanar una frase i guardar cada paraula en una pila
+        System.out.print("Introdueix una frase: ");
+        String frase = sc.nextLine();
+
+        String[] paraules = frase.split(" ");
+
+        for (String p : paraules) {
+            pila.push(p); // guardar en la pila
+        }
+
+        // b) Mostrar la frase en ordre invers traient amb pop()
+         String fraseInvertida = "";
+
+        while (!pila.isEmpty()) {
+            fraseInvertida += pila.pop() + " ";
+        }
+
+        // c) Mostrar frase original i invertida
+        System.out.println("Frase original: " + frase);
+        System.out.println("Frase invertida: " + fraseInvertida);
+
+        sc.close();
+    }
 ```
 
 # 🧠 Exercici S5
 
 ## 📋 Enunciat S5
 
+Es vol simular una pila d’objectes en un magatzem.
+
+**a)** Cada objecte té un nom i un pes.  
+**b)** Els objectes s’apilen amb `push`.  
+**c)** Quan es descarrega el magatzem, s’extrau amb `pop`.  
+**d)** Mostra el nom i el pes de cada objecte mentre es descarrega.  
+**e)** Calcula el pes total de tots els objectes descarregats. 
 
 
 ## 🛠️ Solució proposada
+ a) Ús de dues piles per a guardar la informació
+- Es creen dues estructures `Stack`:  
+  - Una per als **noms** dels objectes.  
+  - Una altra per als **pesos**.  
+- Cada posició de les piles correspon al mateix objecte.
 
+ b) Carregar objectes en el magatzem
+- Quan l’usuari tria l’opció *Carregar objecte*, es demana:
+  - El nom de l’objecte.
+  - El pes en kg.
+- Les dades es guarden amb `push()` en cadascuna de les piles.
+
+ c) Descarregar objectes del magatzem
+- Quan es tria *Descarregar objecte*, s’utilitza `pop()` en les dues piles.
+- S’extrau sempre l’últim objecte que s’ha carregat (LIFO).
+- Es mostra per pantalla el nom i el pes de l’objecte descarregat.
+
+ d) Control del pes total descarregat
+- Cada vegada que un objecte es descarrega, el seu pes s’acumula en una variable `pesTotal`.
+- L’opció *Mostrar pes total* mostra la quantitat total descarregada fins al moment.
+
+ e) Menú per automatitzar les operacions
+- El programa utilitza un menú repetitiu amb les opcions:
+  1. Carregar objecte  
+  2. Descarregar objecte  
+  3. Mostrar pes total descarregat  
+  0. Eixir  
+- L’usuari pot repetir les operacions tantes vegades com vulga fins seleccionar *0*.
 
 ## 📦 Codi Java
 
 ```java
+public static void main(String[] args) {
+          Scanner sc = new Scanner(System.in);
+
+        Stack<String> noms = new Stack<>();
+        Stack<Double> pesos = new Stack<>();
+
+        double pesTotal = 0;   // acumulador del pes descarregat
+        int opcio;
+
+        do {
+            System.out.println("\n--- MENÚ MAGATZEM ---");
+            System.out.println("1. Carregar objecte");
+            System.out.println("2. Descarregar objecte");
+            System.out.println("3. Mostrar pes total descarregat");
+            System.out.println("0. Eixir");
+            System.out.print("Opció: ");
+            opcio = sc.nextInt();
+            sc.nextLine();
+
+            switch (opcio) {
+
+                case 1: // Carregar
+                    System.out.print("Nom de l'objecte: ");
+                    String nom = sc.nextLine();
+
+                    System.out.print("Pes (kg): ");
+                    double pes = sc.nextDouble();
+                    sc.nextLine();
+
+                    noms.push(nom);
+                    pesos.push(pes);
+
+                    System.out.println("Objecte carregat correctament.");
+                    break;
+
+                case 2: // Descarregar
+                    if (noms.isEmpty()) {
+                        System.out.println("No queden objectes al magatzem.");
+                    } else {
+                        String nomDesc = noms.pop();
+                        double pesDesc = pesos.pop();
+
+                        System.out.println("S'ha descarregat: " + nomDesc + " - " + pesDesc + " kg");
+
+                        pesTotal += pesDesc;
+                    }
+                    break;
+
+                case 3: // Pes total
+                    System.out.println("Pes total descarregat fins ara: " + pesTotal + " kg");
+                    break;
+
+                case 0:
+                    System.out.println("Eixint del programa...");
+                    break;
+
+                default:
+                    System.out.println("Opció no vàlida.");
+            }
+
+        } while (opcio != 0);
+
+    }
 ```
