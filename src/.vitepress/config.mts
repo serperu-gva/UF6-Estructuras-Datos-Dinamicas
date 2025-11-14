@@ -28,7 +28,8 @@ export default ({
               { text: '1. Taules hash', link: '/1-hashmap' }, 
               { text: '2. Cues', link: '/2-queue' }, 
               { text: '3. Piles', link: '/3-stack' },
-              { text: '✏️Exercicis', link: '/4-exercicis' }
+              { text: '✏️Exercicis', link: '/4-exercicis' },
+               { text: '✅Solucions', link: '/5-solucions' }
             ]}
           ]
       }
@@ -49,7 +50,8 @@ export default ({
               { text: '1. Taules hash', link: '/ca/1-hashmap' }, 
               { text: '2. Cues', link: '/ca/2-queue' }, 
               { text: '3. Piles', link: '/ca/3-stack' },
-              { text: '✏️Exercicis', link: '/ca/4-exercicis' }
+              { text: '✏️Exercicis', link: '/ca/4-exercicis' },
+               { text: '✅Solucions', link: '/ca/5-solucions' }
             ]}
           ]
       }
@@ -70,7 +72,8 @@ export default ({
              { text: '1. Taules hash', link: '/1-hashmap' }, 
               { text: '2. Cues', link: '/2-queue' }, 
               { text: '3. Piles', link: '/3-stack' },
-              { text: '✏️Exercicis', link: '/4-exercicis' }
+          { text: '✏️Exercicis', link: '/4-exercicis' },
+               { text: '✅Solucions', link: '/5-solucions' }
           ]
         }
       ],
@@ -82,7 +85,8 @@ export default ({
              { text: '1. Taules hash', link: '/ca/1-hashmap' }, 
               { text: '2. Cues', link: '/ca/2-queue' }, 
               { text: '3. Piles', link: '/ca/3-stack' },
-              { text: '✏️Exercicis', link: '/ca/4-exercicis' }
+          { text: '✏️Exercicis', link: '/ca/4-exercicis' },
+              { text: '✅Solucions', link: '/ca/5-solucions' }
           ]
         }
       ]
