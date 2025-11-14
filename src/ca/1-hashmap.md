@@ -16,14 +16,14 @@ En Java, aquesta estructura es coneix com a **HashMap**, però en altres llengua
 
 ## Operacions bàsiques (aplicables a qualsevol llenguatge)
 
-| Operació | Descripció | Equivalent en altres llenguatges |
-|-----------|-------------|-----------------------------------|
-| **put / set / insert** | Afig una nova parella clau-valor | `put()`, `set()`, `dict[key] = value` |
-| **get / access** | Retorna el valor associat a una clau | `get()`, `dict[key]`, `map.get()` |
-| **remove / delete** | Elimina una parella clau-valor | `remove()`, `delete dict[key]` |
-| **containsKey / in** | Comprova si existeix una clau | `containsKey()`, `key in dict` |
-| **keySet / keys** | Retorna totes les claus | `keys()` / `keySet()` |
-| **values** | Retorna tots els valors | `values()` |
+| Operació | Descripció | 
+|-----------|-------------|
+| **put / set / insert** | Afig una nova parella clau-valor |
+| **get / access** | Retorna el valor associat a una clau  |
+| **remove / delete** | Elimina una parella clau-valor | 
+| **containsKey / in** | Comprova si existeix una clau | 
+| **keySet / keys** | Retorna totes les claus |
+| **values** | Retorna tots els valors | 
 
 ---
 

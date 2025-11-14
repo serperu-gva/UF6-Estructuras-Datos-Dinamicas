@@ -12,12 +12,12 @@ El seu funcionament es basa en el principi **FIFO (First In, First Out)**, és a
 
 ## Operacions bàsiques (aplicables a qualsevol llenguatge)
 
-| Operació | Descripció | Equivalent en altres llenguatges |
-|-----------|-------------|-----------------------------------|
-| **enqueue / add / push** | Afig un element al final de la cua | `enqueue()` / `append()` / `push()` |
-| **dequeue / poll / remove** | Lleva i retorna el primer element | `dequeue()` / `pop(0)` / `shift()` |
-| **peek / front / first** | Mostra el primer element sense llevar-lo | `peek()` / `front()` / `first()` |
-| **isEmpty** | Comprova si la cua està buida | `isEmpty()` / `empty()` / `length == 0` |
+| Operació | Descripció | 
+|-----------|-------------|
+| **enqueue / add / push** | Afig un element al final de la cua | 
+| **dequeue / poll / remove** | Lleva i retorna el primer element | 
+| **peek / front / first** | Mostra el primer element sense llevar-lo | 
+| **isEmpty** | Comprova si la cua està buida | 
 
 ---
 

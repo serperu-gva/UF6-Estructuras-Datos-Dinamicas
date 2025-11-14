@@ -11,12 +11,12 @@ Una **pila (Stack)** és una estructura de dades comuna en programació que emma
 
 ## Operacions bàsiques (aplicables a qualsevol llenguatge)
 
-| Operació | Descripció | Equivalent en altres llenguatges |
-|-----------|-------------|-----------------------------------|
-| **push** | Afig un element al final (cima) de la pila | `push()` / `append()` |
-| **pop** | Lleva i retorna l’últim element | `pop()` / `removeLast()` |
-| **peek / top** | Mostra l’últim element sense llevar-lo | `peek()` / `top()` |
-| **isEmpty** | Comprova si la pila està buida | `isEmpty()` / `empty()` / `length == 0` |
+| Operació | Descripció | 
+|-----------|-------------|
+| **push** | Afig un element al final (cima) de la pila | 
+| **pop** | Lleva i retorna l’últim element | 
+| **peek / top** | Mostra l’últim element sense llevar-lo |
+| **isEmpty** | Comprova si la pila està buida | 
 
 ---
 
