@@ -117,9 +117,8 @@ public class EjemploHashMap {
     System.out.println("Edad de Maria: " + edadMaria);
 
     // 🔹 Recorrido con entrySet()
-    for (Map.Entry<String, Integer> entrada : persona.entrySet()) {
-      String clave = entrada.getKey();
-      int valor = entrada.getValue();
+    for (String clave : persona.keySet()) {
+      int valor = persona.get(clave);
       System.out.println(clave + " - " + valor);
     }
 
