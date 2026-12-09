@@ -67,19 +67,18 @@ int edadMaria = persona.get("Maria"); //edadMaria = 25
 
 Veremos que es muy rápido y fácil acceder a los valores a partir de la clave.
 
-Para recorrer el mapa se puede utilizar un **bucle foreach** que itera directamente sobre las **entradas** del mapa.
+Para recorrer el mapa se puede utilizar un **bucle foreach** que itera directamente sobre las **claves** del mapa.
 
 ::: tabs
 == Java
 
 - Cada entrada (Entry) contiene una clave y el valor asociado.
-- Esto se consigue con el método `entrySet()`, que devuelve un conjunto (`Set`) de objetos `Map.Entry`.
-Cada `Map.Entry` representa una pareja clave-valor dentro del mapa.
+- Esto se consigue con el método `keySet()`, que devuelve un conjunto (`Set`) de claves de tipo Clave.
+Con cada clave obtengo el valor de tipo Valor del mapa.
 
 ```java
-for (Map.Entry<Clave, Valor> entrada : mapa.entrySet()) {
-    // Accedemos a la clave y al valor
-    Clave clave = entrada.getKey();
+for (Clave clave : mapa.keySet()) {
+    // Con la clave, accedemos al valor
     Valor valor = entrada.getValue();
 
     // Realizamos alguna acción con ellos
