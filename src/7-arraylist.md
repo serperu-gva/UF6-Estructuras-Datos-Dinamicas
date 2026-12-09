@@ -1,4 +1,4 @@
-# 7. La clase ArrayList (Java)
+# 1. La clase ArrayList (Java)
 
 Los ArrayList son una clase de la biblioteca de colecciones de Java que implementan la interfaz List. Permiten almacenar elementos dentro de una lista dinámica cuyo tamaño puede aumentar y disminuir a medida que se van añadiendo o eliminando elementos.
 
