@@ -1,7 +1,7 @@
 import { tabsMarkdownPlugin } from 'vitepress-plugin-tabs'
 
 export default ({
-  base: '/UF5_2-60v8ej7NDx63X55NNgvq/',
+  base: '/UF6-Estructuras-Datos-Dinamicas/',
   outDir: '../docs',
   markdown: {
     config(md) {
@@ -16,42 +16,21 @@ export default ({
       label: 'Español',
       lang: 'es-ES',
       link: '/',
-      title: 'UF5.2 - Estructuras de Datos Dinámicas II',
-      description: 'Unidad 5.2 donde se introducen las estructuras de datos dinámicas avanzadas.',
+      title: 'UF6 - Estructuras de Datos Dinámicas',
+      description: 'Unidad 6 donde se introducen las estructuras de datos dinámicas avanzadas.',
       themeConfig: {
-        siteTitle: 'Estructuras de </br>Datos Dinámicas II',
+        siteTitle: 'Estructuras de </br>Datos Dinámicas',
         outline: { label: 'En esta página' },
           docFooter: { prev: 'Anterior', next: 'Siguiente' },
           nav: [
             { text: '🏠 Inicio', link: '/' },
             { text: '📚 Contenidos', items: [
-              { text: '1. Taules hash', link: '/1-hashmap' }, 
-              { text: '2. Cues', link: '/2-queue' }, 
-              { text: '3. Piles', link: '/3-stack' },
-              { text: '✏️Exercicis', link: '/4-exercicis' },
-               { text: '✅Solucions', link: '/5-solucions' }
-            ]}
-          ]
-      }
-    },
-    ca: {
-      label: 'Valencià',
-      lang: 'ca-ES',
-      link: '/ca/',
-      title: 'U5.2 - Estrucutures de Dades Dinàmiques II',
-      description: 'Unitat 5.2 on s\'introduïxen les estructures de dades dinàmiques avançades.',
-      themeConfig: {
-        siteTitle: 'Estrucutures de </br>Dades Dinàmiques II',
-        outline: { label: 'En aquesta pàgina' },
-          docFooter: { prev: 'Anterior', next: 'Següent' },
-          nav: [
-            { text: '🏠 Inici', link: '/ca/index' },
-            { text: '📚 Continguts', items: [
-              { text: '1. Taules hash', link: '/ca/1-hashmap' }, 
-              { text: '2. Cues', link: '/ca/2-queue' }, 
-              { text: '3. Piles', link: '/ca/3-stack' },
-              { text: '✏️Exercicis', link: '/ca/4-exercicis' },
-               { text: '✅Solucions', link: '/ca/5-solucions' }
+              { text: '1. ArrayLists', link: '/7-arraylist' }, 
+              { text: '2. Colas', link: '/2-queue' }, 
+              { text: '3. Pilas', link: '/3-stack' },
+              { text: '1. Diccionarios o Tablas Hash', link: '/1-hashmap' }, 
+              { text: '✏️Exercicios', link: '/4-exercicis' },
+               { text: '✅Soluciones', link: '/5-solucions' }
             ]}
           ]
       }
@@ -74,19 +53,6 @@ export default ({
               { text: '3. Piles', link: '/3-stack' },
           { text: '✏️Exercicis', link: '/4-exercicis' },
                { text: '✅Solucions', link: '/5-solucions' }
-          ]
-        }
-      ],
-      '/ca/': [
-        { text: '📚 Continguts', items: [
-           
-       //     { text: '<img src="../img/logo-gva.png" class="logo-anim" style="vertical-align:middle; height:150px; margin-top:100px;">', link: '' },
-       //   { text: '<img src="../img/logo-centro.png" class="logo-anim" style="vertical-align:middle; height:150px;">', link: '' },
-             { text: '1. Taules hash', link: '/ca/1-hashmap' }, 
-              { text: '2. Cues', link: '/ca/2-queue' }, 
-              { text: '3. Piles', link: '/ca/3-stack' },
-          { text: '✏️Exercicis', link: '/ca/4-exercicis' },
-              { text: '✅Solucions', link: '/ca/5-solucions' }
           ]
         }
       ]
